@@ -106,8 +106,44 @@ function setupLightbox() {
 }
 
 
+/* ---------- 5. SCROLL REVEAL ---------- */
+function setupReveal() {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+
+  var targets = document.querySelectorAll(
+    '.section-title, .about, .skill-group, .project, .org, .cert-card, .contact-intro, .contact-links li'
+  );
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      var el = entry.target;
+      observer.unobserve(el);
+      el.classList.add('in');
+      // Remove the helper classes afterwards so hover effects work normally
+      setTimeout(function () {
+        el.classList.remove('reveal', 'in');
+        el.style.transitionDelay = '';
+      }, 1000 + (parseInt(el.dataset.delay, 10) || 0));
+    });
+  }, { threshold: 0.12 });
+
+  targets.forEach(function (el) {
+    var siblings = el.parentElement.children;
+    var index = Array.prototype.indexOf.call(siblings, el);
+    var delay = Math.min(index, 4) * 90;
+    el.dataset.delay = delay;
+    el.style.transitionDelay = delay + 'ms';
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+}
+
+
 /* ---------- START EVERYTHING ---------- */
 setupMobileMenu();
 setupHeaderScroll();
 setupActiveLink();
 setupLightbox();
+setupReveal();

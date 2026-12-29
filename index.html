@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/effects.css" />
 
   <!-- Script -->
   <script src="js/main.js" defer></script>
@@ -69,9 +70,9 @@
       <a class="nav-brand" href="#home">Portfolio</a>
 
       <ul class="nav-links" id="navLinks">
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#involvement">Involvement</a></li>
         <li><a href="#certificates">Certificates</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -87,6 +88,19 @@
 
     <!-- ================= HERO ================= -->
     <section class="hero" id="home">
+      <div class="bg-fx" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="sym sym-1">&lt;/&gt;</span>
+        <span class="sym sym-2">{ }</span>
+        <span class="sym sym-3">;</span>
+        <span class="sym sym-4">01</span>
+        <span class="sym sym-5">=&gt;</span>
+        <span class="sym sym-6">( )</span>
+        <span class="sym sym-7">#</span>
+        <span class="sym sym-8">&lt;/&gt;</span>
+      </div>
       <div class="container hero-inner">
 
         <div class="hero-text">
@@ -121,89 +135,6 @@
               <p class="photo-card-sub">3rd year, DNSC</p>
             </div>
           </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ================= ABOUT ================= -->
-    <section class="section section-paper" id="about">
-      <div class="container">
-
-        <div class="section-title">
-          <span class="title-icon"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></span>
-          <h2>About</h2>
-        </div>
-
-        <div class="about">
-          <p class="about-statement">Building with curiosity, one line at a time.</p>
-          <div class="about-text">
-            <p>I am a 3rd-year BSIT student at Davao Del Norte State College who enjoys building web systems with PHP, Laravel, Flask, Java, Python and MySQL. I am also active in student leadership and tech communities, and I am always learning through hands-on projects.</p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ================= SKILLS ================= -->
-    <section class="section section-white" id="skills">
-      <div class="container">
-
-        <div class="section-title">
-          <span class="title-icon"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span>
-          <h2>Skills</h2>
-        </div>
-
-        <div class="skill-columns">
-        <div class="skill-group">
-          <h3 class="skill-group-title">Programming languages</h3>
-          <ul class="skill-grid">
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-terminal"/></svg></span>
-              <span class="skill-name">Python</span>
-            </li>
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-server"/></svg></span>
-              <span class="skill-name">PHP</span>
-            </li>
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-coffee"/></svg></span>
-              <span class="skill-name">Java</span>
-            </li>
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span>
-              <span class="skill-name">Laravel</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h3 class="skill-group-title">Markup languages</h3>
-          <ul class="skill-grid">
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></span>
-              <span class="skill-name">HTML5</span>
-            </li>
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-layout"/></svg></span>
-              <span class="skill-name">CSS3</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h3 class="skill-group-title">SQL</h3>
-          <ul class="skill-grid">
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-database"/></svg></span>
-              <span class="skill-name">MySQL</span>
-            </li>
-            <li class="skill">
-              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-table"/></svg></span>
-              <span class="skill-name">SQL queries</span>
-            </li>
-          </ul>
-        </div>
         </div>
 
       </div>
@@ -279,6 +210,89 @@
           </li>
 
         </ol>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section-white" id="about">
+      <div class="container">
+
+        <div class="section-title">
+          <span class="title-icon"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></span>
+          <h2>About</h2>
+        </div>
+
+        <div class="about">
+          <p class="about-statement">Building with curiosity, one line at a time.</p>
+          <div class="about-text">
+            <p>I am a 3rd-year BSIT student at Davao Del Norte State College who enjoys building web systems with PHP, Laravel, Flask, Java, Python and MySQL. I am also active in student leadership and tech communities, and I am always learning through hands-on projects.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section-paper" id="skills">
+      <div class="container">
+
+        <div class="section-title">
+          <span class="title-icon"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span>
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skill-columns">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Programming languages</h3>
+          <ul class="skill-grid">
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-terminal"/></svg></span>
+              <span class="skill-name">Python</span>
+            </li>
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-server"/></svg></span>
+              <span class="skill-name">PHP</span>
+            </li>
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-coffee"/></svg></span>
+              <span class="skill-name">Java</span>
+            </li>
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span>
+              <span class="skill-name">Laravel</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">Markup languages</h3>
+          <ul class="skill-grid">
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></span>
+              <span class="skill-name">HTML5</span>
+            </li>
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-layout"/></svg></span>
+              <span class="skill-name">CSS3</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">SQL</h3>
+          <ul class="skill-grid">
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-database"/></svg></span>
+              <span class="skill-name">MySQL</span>
+            </li>
+            <li class="skill">
+              <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-table"/></svg></span>
+              <span class="skill-name">SQL queries</span>
+            </li>
+          </ul>
+        </div>
+        </div>
+
       </div>
     </section>
 
@@ -382,6 +396,10 @@
 
   <!-- ================= CONTACT + FOOTER ================= -->
   <footer class="contact" id="contact">
+    <div class="bg-fx" aria-hidden="true">
+      <span class="orb orb-4"></span>
+      <span class="orb orb-5"></span>
+    </div>
     <div class="container">
 
       <div class="contact-top">
